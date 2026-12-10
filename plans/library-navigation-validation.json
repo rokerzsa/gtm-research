@@ -21,9 +21,30 @@
       "pages": 9,
       "firstPrevious": null,
       "lastNext": null
+    },
+    {
+      "company": "Unacademy",
+      "sidebar": "unacademyBook",
+      "pages": 11,
+      "firstPrevious": null,
+      "lastNext": null
+    },
+    {
+      "company": "Physics Wallah",
+      "sidebar": "physicsWallahBook",
+      "pages": 9,
+      "firstPrevious": null,
+      "lastNext": null
+    },
+    {
+      "company": "BYJU’S",
+      "sidebar": "byjusBook",
+      "pages": 16,
+      "firstPrevious": null,
+      "lastNext": null
     }
   ],
-  "pages": 31,
+  "pages": 67,
   "checks": [
     "company sidebar ancestry and association",
     "exact registered reading sequence and manual Next/Previous links",

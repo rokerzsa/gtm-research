@@ -1,0 +1,12 @@
+# BYJU’S revision ledger
+
+## Edition 2 — founder GTM revision, 10 December 2026
+
+Trigger: user’s 18-point review and explicit request recorded in DEC-0003. Previous edition preserved in [archive](archive/edition-1-book/index.md), outside published docs. Added concrete early sales and local organizing, product distribution choices, learner/parent workflow, content economics, channel evidence, comparative acquisitions, timeline, financing handoffs and intervention evidence. Added illustrative buyer/offer, acquisition/delivery and cohort/cash chapters; historical claims remain separate from invented numbers. SRC-0047–0055 and CLM-0007–0011 support affected passages. RT-0004–0005 were separately challenged by the same investigator and remain qualified. The same investigator completed the coverage, strategic-depth, evidence and reader/editorial reviews; local arithmetic, link, build, navigation and browser-tree checks are recorded in the review and completion dossier. The revision is ready for user review with evidence qualifications; user acceptance remains pending.
+
+
+## Edition 3 — actionable founder GTM playbook, 10 December 2026
+
+Trigger: the user's explicit request recorded in DEC-0005 to fix the 19 readiness gaps. Preserved the previous ten-page edition in [archive](archive/edition-2-book/index.md), excluded from publication. Added six registered playbook chapters for market discovery, acquisition and sales, delivery and learner assessment, economics and cash, repeat decisions and optional institutional procurement. Reworked the historical evidence-to-decision bridge and restricted the original 13-customer repeat criterion. Source records SRC-0060–0064, CLM-0012–0014 and distinct same-investigator challenge passes RT-0006–0008 support the new work; all challenge dispositions are qualified. The [19-gap review](reviews.md#edition-3-playbook--review-against-the-19-readiness-gaps) records specific repairs and remaining limits. Local build, navigation, arithmetic, link, source and browser-tree checks passed with the report-write retry documented there. Ready for user review with evidence qualifications; acceptance pending.
+
+Final reader correction: the sample funnel’s 54 attendees are families rather than people, and the text now states its group-format, moderation, platform-cost and permissioned attempt-tracking assumptions. The site was rebuilt and verified after this correction.
