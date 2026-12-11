@@ -4,9 +4,9 @@
 |---|---|
 | Workspace ID | W-GTM-RESEARCH-001 |
 | Convention version | 1.0 |
-| Last issued project number | 6 |
+| Last issued project number | 7 |
 | Last issued concept number | 3 |
-| Unresolved recovery | none; 12 November sequential usefulness revisions reconciled for PRJ-0003 edition 3, PRJ-0001 edition 2.5 and PRJ-0002 edition 2; all ready-for-user-review-qualified, new acceptance pending |
+| Unresolved recovery | none; PRJ-0007 BrightCHAMPS book completed and validated, ready for user review with evidence qualifications; acceptance pending. Prior sequential usefulness revisions for PRJ-0003, PRJ-0001, and PRJ-0002 were reconciled. |
 
 ## Allocation invariants
 

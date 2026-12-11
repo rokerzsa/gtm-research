@@ -42,9 +42,16 @@
       "pages": 16,
       "firstPrevious": null,
       "lastNext": null
+    },
+    {
+      "company": "BrightCHAMPS",
+      "sidebar": "brightChampsBook",
+      "pages": 9,
+      "firstPrevious": null,
+      "lastNext": null
     }
   ],
-  "pages": 67,
+  "pages": 76,
   "checks": [
     "company sidebar ancestry and association",
     "exact registered reading sequence and manual Next/Previous links",

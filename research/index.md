@@ -6,6 +6,8 @@
 
 ## Research projects
 
+- [PRJ-0007 — BrightCHAMPS GTM case](projects/PRJ-0007-brightchamps-gtm/index.md) — [revised reader book](projects/PRJ-0007-brightchamps-gtm/book/index.md) through 11 December 2026; post-correction library check passed; earlier browser check covered the prior text; acceptance pending.
+
 - [PRJ-0006 — BYJU’S rise and decline](projects/PRJ-0006-byjus-gtm/index.md) — [book](projects/PRJ-0006-byjus-gtm/book/index.md) and founder GTM playbook available for user review; subsequent execution review identifies unresolved issues; through 10 December 2026; acceptance pending.
 
 - [PRJ-0005 — Physics Wallah edtech GTM case](projects/PRJ-0005-physics-wallah-gtm/index.md) — [book](projects/PRJ-0005-physics-wallah-gtm/book/index.md) edition 2 ready for user review with evidence qualifications; through 10 December 2026.
