@@ -20,6 +20,21 @@ The user-requested review identified 11 places where edition 1 either omitted pu
 | 10. Evidence chain | Reader FY22 links and SRC-0019 locator now use the verified Inc42 URL; SRC-0047 stays marked as duplicate audit alias, not independent corroboration. | Audit covered identified discrepancies and selected links, not the live availability of every external URL. |
 | 11. Rival explanations | Overview now lists predictions and observed/missing indicators for integrated platform, local-economics response and capital-enabled expansion; review/red-team addenda retest them. | Private cohort, contribution and deal data prevent causal adjudication. |
 
+## Edition 3 evidence integrated — 11 December 2026
+
+The reader now follows the buyer path across the overview, early-demo case, family offers, India school pivot, acquisitions, class economics, academic expansion and outcome evidence. The five planned improvements are integrated from the registered sources SRC-0060–0064:
+
+| Evidence added | Reader treatment | What it still cannot establish |
+|---|---|---|
+| BITS Pilani participant’s early Middle East demo account and the separately sourced Facebook free-demo campaign | Chapter 2 attributes lead volume, demo coordination and matching claims to the participant; the figures have no shared denominator or paid-conversion result. | First paying family, demo attendance, paid conversion, campaign spend and CAC. |
+| US family offer and Create & Learn comparison | Chapter 3 gives the displayed group/one-to-one prices and minimum commitment alongside a different K–2 trial product. | Transaction prices, matched conversion or family preference. |
+| Affiliate referral terms and self-paced Vedic Maths offer | Chapter 3 describes the referral link/dashboard and stated commission tiers, then separates the self-paced lesson unit from a live package. | Settled payouts, affiliate share, course completion, support costs and cross-sell. |
+| Vietnam teacher pay and FY22 geographic allocations | Chapter 6 shows VND15,000–25,000 in teacher pay per attending learner-hour at the stated lower hourly rate. It reports the three FY22 geography amounts and notes they sum to ₹18.365 crore against ₹22.5 crore total. | Filled classes, realized attendance, total contribution, a complete revenue allocation, or group profitability. |
+| Academic demand and management’s 2025 growth ambition | Chapter 7 distinguishes repeat purchase by existing families from first purchases by new academic customers. | Whether either route grew, whether the tripling target was met, or why it would have been met. |
+| Vietnam city attribution and new reading sequence | The book assigns the November 2023 count to Vietnam without cities and the August 2024 count to HCMC; it separates the country and city observations and keeps site continuity unknown. It orders the India school chapter before acquisitions and groups the pages by reader journey. | Whether those four sites persisted or the later 20-hub target was completed. |
+
+The edition 3 evidence adds specificity but does not close the original material private-data gaps. The next section retains those revisit triggers.
+
 ## PRJ-0007:GAP-0001 — Consolidated group financials and perimeter
 
 **Question:** What are the global group’s revenue, profit/loss, cash flow, debt, cash balance, and revenue/cost allocation by entity and geography after FY23?

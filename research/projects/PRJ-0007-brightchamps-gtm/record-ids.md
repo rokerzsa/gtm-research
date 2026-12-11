@@ -6,8 +6,8 @@ PRJ-0007, single writer. IDs are allocated here before their records are written
 |---|---:|
 | DEC | 1 |
 | RC | 1 |
-| SRC | 59 |
-| CLM | 26 |
+| SRC | 64 |
+| CLM | 28 |
 | RT | 7 |
 | GAP | 8 |
 
@@ -25,3 +25,13 @@ Reserved before record creation for the user-requested revision:
 - CLM-0025 — Public teacher-selection, training and delivery workflow claims.
 - CLM-0026 — Comparative market-localized GTM synthesis across MENA, Vietnam and India.
 - RT-0007 — Retest of localized channels and the platform-versus-adjacency hypothesis.
+
+Reserved for the 11 December review of the committed second edition
+
+- SRC-0060 — BITS Pilani Practice School II Chronicles, first semester 2020–21, student accounts of the BrightCHAMPS sales and demo operation.
+- SRC-0061 — BrightCHAMPS India affiliate program and advertised referral commissions.
+- SRC-0062 — BrightCHAMPS US storefront with one-to-one and group coding offers for a first grader.
+- SRC-0063 — Create & Learn US Scratch Junior offer for grades K–2.
+- SRC-0064 — BrightCHAMPS India self-paced Vedic Maths product page.
+- CLM-0027 — Academic-subject expansion as existing-customer cross-sell, new-family acquisition, or both.
+- CLM-0028 — Vietnam offline finance teacher-pay-per-attendee illustration.

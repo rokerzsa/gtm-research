@@ -115,3 +115,16 @@ The official home and careers pages describe a staged educator screen, demo, cer
 **Retest adjudication:** The adaptive-market interpretation is more explanatory than describing a uniform global funnel, but does not disprove capital-led adjacency or establish why a particular market/channel was chosen. The three mechanisms can coexist. No comparative profitability, completion of the 20-hub plan, market share or causal effect of the pivot is established. The reader keeps the conclusion qualified and identifies the private data that could resolve it.
 
 The revision red-team pass is source-seeking and same-investigator; it is not independent-personnel review. No paid access, outreach, or deployment occurred.
+
+## Edition 3 adversarial retest — 11 Dec 2026
+
+The same investigator challenged the new passages against their source scope and plausible alternative readings:
+
+- **Early demos:** SRC-0060 is a participant’s first-person placement account, not company reporting. The 5,000+ prospective leads, 200+ daily demos and 30% completion claim measure different things. They cannot establish paid conversion, spend or the first family; the reader says so.
+- **US purchase and competitor:** BrightCHAMPS’ US price and minimum are a storefront snapshot. Create & Learn’s $15 promotion is a 45-minute introductory class for K–2 groups, not a matched alternative to a 45-session Grade 1 course. The reader compares purchase steps and commitment, not performance or value for money.
+- **Affiliate and self-paced offers:** the affiliate page advertises 10%/12%/15% and a dashboard but mixes sign-up and sale language. Vedic Maths describes a 15-lesson self-paced product but does not report completion or later live-course sales. The reader makes no sales, payout or margin inference.
+- **Vietnam counts and pay:** Moneycontrol’s November 2023 count is country-level; KrASIA’s August 2024 count names HCMC. Continuity is unknown. UEF job terms support arithmetic on a hypothetical full class, not a realized class margin or a verified 20-hub footprint.
+- **FY22 geography:** the three reported allocations total ₹18.365 crore against ₹22.5 crore entity revenue. Since the report does not bridge the difference, the reader does not present a complete geographic split or infer group earnings.
+- **Academic growth:** parent/child demand and the tripling ambition are management-reported. Both existing-customer cross-sell and new-family acquisition could explain subject growth. Catalog listings cannot distinguish them; the chapter specifies the cohort records needed.
+
+These checks strengthen attribution and define the reach of each new claim. They do not resolve market/channel mix, conversion, acquisition returns, renewals, learning outcomes or consolidated profitability. The retest is same-investigator and is not an independent-personnel review.

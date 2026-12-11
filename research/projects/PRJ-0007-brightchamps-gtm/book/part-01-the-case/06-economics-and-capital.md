@@ -1,45 +1,43 @@
 ---
-title: "Capital, reported growth and the economics gap"
+title: "Class costs and company economics"
 ---
 
-# Capital, reported growth and the economics gap
+# Class costs and company economics
 
-BrightCHAMPS’ public growth story combines a large early venture round, later management-reported expansion, and substantial losses in the Indian legal entity. These records describe different periods and different financial perimeters. They do not add up to a consolidated profit-and-loss statement or a customer acquisition model.
+The public record gives a few price, teaching-pay and legal-entity figures. They can illustrate a cost per class or show where some revenue was booked. They cannot be combined into BrightCHAMPS’ global unit economics.
 
-## Venture capital funded an expansion strategy
+## A Vietnam teaching-pay illustration
 
-In November 2021 the company announced $63 million raised, including a $51 million round led by Premji Invest. TechCrunch reported an approximately $500 million valuation. The CEO said customer revenue had financed the business before the institutional round. In 2022, management discussed a plan for up to $100 million of acquisitions during FY23. The first figures are announced financing and a reported private valuation; the last is an ambition, not completed spend. None is operating revenue or cash available today. ([TechCrunch financing coverage](https://techcrunch.com/2021/11/07/edtech-startup-brightchamps-comes-out-of-stealth-mode-with-63-million-funding/), [ETtech on the M&A plan](https://economictimes.indiatimes.com/tech/startups/edtech-brightchamp-eyes-mas-for-growth/articleshow/92343895.cms))
+A September 2026 University of Economics and Finance notice recruits offline finance teachers for classes of six to ten pupils at a listed rate of VND150,000–170,000 per teaching hour. At the bottom of that advertised range, VND150,000 divided evenly across six attending learners is VND25,000 per learner-hour; across ten, it is VND15,000. ([UEF employer notice](https://www.uef.edu.vn/qhdn/cong-viec-part-time/td09-26-cong-ty-tnhh-schola-brightchamps-part-time-38108))
 
-The sequence suggests that capital was meant to accelerate a model already selling live classes: enter markets, add subjects and buy capabilities instead of waiting for each new product or channel to grow organically. That is a plausible reading of the company’s choices. There is no public use-of-funds breakdown or acquisition return series with which to test it.
+This is a teaching-pay illustration, not a class margin or price to the family. It assumes the posted class size is filled and the teacher’s paid hour maps to one class hour. It leaves out rent, preparation, curriculum, sales, scheduling, support, equipment and empty seats. The vacancy also does not prove the role was filled or the classes ran.
 
-## What the Indian filings show
+## Financing and the India entity’s accounts
 
-Reporting based on filings for Brightchamps Tech Private Limited shows standalone operating revenue of ₹22.5 crore in FY22 and ₹17.4 crore in FY23. Net loss increased from roughly ₹98.7 crore to ₹159.5 crore. Total expenses were reported at ₹121.1 crore and ₹180.1 crore respectively. ([Inc42 FY22 report](https://inc42.com/buzz/edtech-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/), [Inc42 FY23 report](https://inc42.com/buzz/edtech-soonicorn-brightchamps-spent-inr-10-to-earn-every-inr-1-from-ops-in-fy23/))
+In November 2021 BrightCHAMPS announced $63 million raised, including a $51 million round led by Premji Invest. TechCrunch reported a valuation near $500 million and quoted the CEO saying the business had grown on customer revenue before institutional financing. In 2022 management discussed a plan to use up to $100 million for acquisitions in FY23. The valuation is a private financing report; the acquisition figure was an ambition, not verified spend. ([TechCrunch funding report](https://techcrunch.com/2021/11/07/edtech-startup-brightchamps-comes-out-of-stealth-mode-with-63-million-funding/), [ETtech on the acquisition plan](https://economictimes.indiatimes.com/tech/startups/edtech-brightchamp-eyes-mas-for-growth/articleshow/92343895.cms))
 
-| Indian entity, standalone | FY22 | FY23 |
+Inc42’s reporting on filings for Brightchamps Tech Private Limited gives this standalone view:
+
+| Indian legal entity | FY22 | FY23 |
 |---|---:|---:|
 | Operating revenue | ₹22.5 cr | ₹17.4 cr |
 | Total expenses | ₹121.1 cr | ₹180.1 cr |
-| Net loss | ~₹98.7 cr | ₹159.5 cr |
+| Net loss | ₹98.7 cr | ₹159.5 cr |
 | Marketing expense | ₹42.4 cr | ₹58.2 cr |
 
-Dividing total expense by operating revenue gives about ₹5.38 per revenue rupee in FY22 and ₹10.35 in FY23. Marketing expense alone was about 1.88 and 3.34 times the Indian entity’s operating revenue. These ratios describe the filed entity’s expense structure. They are not customer-level CAC or proof that every expense supported India sales: the company told reporters that revenue was collected through foreign entities and expenses were borne in India. A secondary account of a 2021 Facebook campaign says free-demo bookings rose 2.5×, but supplies neither campaign spend nor a paid-enrollment denominator; it cannot connect marketing outlay to customer acquisition cost or revenue. ([Moneycontrol’s FY22 report](https://www.moneycontrol.com/news/business/startup/edtech-brightchamps-spends-rs-42-4-cr-on-advertising-to-generate-rs-22-5-cr-from-ops-10369351.html), [company explanation reported by Moneycontrol](https://www.moneycontrol.com/news/business/startup/edtech-soonicorn-brightchamps-gives-india-business-a-makeover-acquires-90-of-learners-via-schools-11742071.html), [IFHE teaching material](https://www.ifheindia.org/dlp/selflearningmaterial2021/Book/6.4%20Integrated%20Marketing%20Communications%20Block%204.pdf#page=122))
+Total expenses were about ₹5.4 per rupee of operating revenue in FY22 and ₹10.3 in FY23. Marketing expense was about 1.9 and 3.3 times the entity’s operating revenue, respectively. These ratios describe the filed Indian entity, not customer-acquisition cost: they do not connect spend to market-level paid families, and the company said revenue was collected through several overseas entities while expenses sat in India. FY23 employee benefits were reported at ₹73.1 crore, including ₹25 crore in ESOP expense. ([Inc42 FY22 filing report](https://inc42.com/buzz/edtech-soonicorn-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/), [Inc42 FY23 filing report](https://inc42.com/buzz/edtech-soonicorn-brightchamps-spent-inr-10-to-earn-every-inr-1-from-ops-in-fy23/), [Moneycontrol on the company’s explanation](https://www.moneycontrol.com/news/business/startup/edtech-brightchamps-spends-rs-42-4-cr-on-advertising-to-generate-rs-22-5-cr-from-ops-10369351.html))
 
-FY23 employee benefits were reported at ₹73.1 crore, including ₹25 crore in ESOP expense. This helps explain the expense base, but does not show cash payroll or the number of teaching hours purchased. These filings are useful evidence of pressure in the Indian entity; the reported structure leaves consolidated group economics unknown.
+## The FY22 geographic figures do not reconcile
 
-## Growth claims use different denominators
+Inc42 reported that the Indian entity booked ₹22.5 crore of total operating revenue in FY22. It attributed ₹46.5 lakh to India, ₹5 crore to Indonesia and ₹12.9 crore to the rest of the world. The three stated allocations total ₹18.365 crore, leaving ₹4.135 crore below the reported total. The article does not reconcile that difference, so these amounts should not be treated as a complete geographic table. Inc42 also reported the company’s explanation that overseas entities collected additional revenue and noted that it did not receive those entities’ accounts. The Indian filing therefore cannot establish the wider group’s revenue or profitability. ([Inc42 FY22 filing report](https://inc42.com/buzz/edtech-soonicorn-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/))
 
-In January 2025, the CEO told ETtech that calendar-year 2024 top line grew 64%, the United States was the largest region and Southeast Asia the second-largest, and 90% of revenue came from online business. These are management-reported figures without audited geographic or channel segments. “Online” could include both parent sales and school-delivered digital programs; it does not resolve the India B2B versus B2C mix. ([ETtech’s Edjust and growth report](https://economictimes.indiatimes.com/tech/startups/edtech-firm-brightchamps-buys-k12-marketplace-edjust/articleshow/117377099.cms))
+## Reported growth still lacks a common denominator
 
-The company also publishes changing totals for countries, students, learning sessions and staff. “Registered learners,” “young minds,” monthly classes and annual sessions are not interchangeable measures. Without definitions, dates and a paying-customer denominator, none can be converted into net revenue retention, average revenue per learner or course completion. ([company timeline](https://brightchamps.com/about), [2021 release](https://www.prnewswire.com/in/news-releases/brightchamps-raises-63-million-dollars-to-help-children-learn-next-generation-skills-894822993.html), [2025 year-in-review description](https://www.youtube.com/watch?v=TQbgdXflSuY))
+In January 2025 the CEO said calendar-year 2024 top-line growth was 64% and 90% of revenue was online. These are management-reported figures without audited regional or channel accounts. “Online” does not separate parent purchases from school-arranged online classes, and the growth figure does not identify net revenue after refunds or repeat sales. ([ETtech on Edjust and 2024 results](https://economictimes.indiatimes.com/tech/startups/edtech-firm-brightchamps-buys-k12-marketplace-edjust/articleshow/117377099.cms))
 
-## Why unit economics cannot be reconstructed
+BrightCHAMPS publishes different counts for registered learners, children, classes and teaching sessions. They are not interchangeable with paid customers or completed courses. The public sources do not link a market’s leads and ad spend to trial attendance, conversion, net price, delivery cost, completion and renewal.
 
-The public record supplies some inputs but not the links between them. We can observe package prices, school-channel terms reported in 2023, marketing expense in two standalone Indian filings and management’s statement that direct-to-parent acquisition was costly. We cannot connect those items to market-level paid enrollments, refunds, teacher utilization, class completion, renewal or cash collections.
+A useful next disclosure would track those measures by market, course format and buyer route. It would also separate family repeat purchases from school renewals and acquisition-led sales. Until then, the school pivot is a response to management’s reported acquisition pressure, not a publicly demonstrated improvement in contribution or group profitability.
 
-The company profile available in 2026 continued to list FY23 as the latest Indian filing. The Indian entity was active in public identity records, but no consolidated accounts for the wider brand/group were located. One aggregator advertised later financials while presenting inconsistent capital and sales figures for the entity; it was excluded. Paid statutory documents were not accessed. ([The Company Check entity profile](https://www.thecompanycheck.com/company/brightchamps-tech-private-limited/U80902TG2020PTC141486), [GLEIF entity record](https://lei.bloomberg.com/leis/view/2549003HDBKIXLOHK314), [excluded inconsistent aggregator summary](https://mycorporateinfo.com/business/brightchamps-tech-private-limited/insights), [MCA public-record help](https://www.mca.gov.in/MCA21/dca/WebHelp/Help_MCA21_English.pdf#page=35))
-
-For an investor or operator, the decisive missing bridge is a consistent cohort view by market and channel: lead source and cost, demo attendance, paid conversion, net price after discounts/refunds, delivery cost, completion and renewal. Until that is available, the school pivot is a rational response to reported acquisition pressure, not a publicly demonstrated profitability fix.
-
-**Previous:** [The India school pivot](05-india-school-pivot.md)  
-**Next:** [The 2024–2026 direction](07-current-direction.md)
+**Previous:** [What the four acquisitions added](04-acquisitions.md)  
+**Next:** [Academic expansion and current direction](07-current-direction.md)

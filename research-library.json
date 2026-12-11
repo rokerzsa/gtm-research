@@ -137,12 +137,16 @@
     "title": "BrightCHAMPS: building a global learning business",
     "description": "How a live coding offer expanded into a multi-market learning portfolio, why India shifted toward schools, and what public evidence says about its economics and current direction.",
     "chapters": [
-      {"label": "The BrightCHAMPS case", "chapters": [
+      {"label": "Reaching a learner", "chapters": [
         "part-01-the-case/01-complete-gtm-system",
         "part-01-the-case/02-origins-and-global-first",
-        "part-01-the-case/03-products-pricing-and-parent-funnel",
-        "part-01-the-case/04-acquisitions",
+        "part-01-the-case/03-products-pricing-and-parent-funnel"
+      ]},
+      {"label": "Selling through schools and hubs", "chapters": [
         "part-01-the-case/05-india-school-pivot",
+        "part-01-the-case/04-acquisitions"
+      ]},
+      {"label": "Economics and outcomes", "chapters": [
         "part-01-the-case/06-economics-and-capital",
         "part-01-the-case/07-current-direction",
         "part-01-the-case/08-customer-evidence-and-limits"

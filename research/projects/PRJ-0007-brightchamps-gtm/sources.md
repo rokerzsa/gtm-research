@@ -56,7 +56,7 @@ Public-source investigation through 11 December 2026. “Direct” means the pag
 
 ## PRJ-0007:SRC-0014
 
-[Moneycontrol: BrightCHAMPS shifts India toward schools](https://www.moneycontrol.com/news/business/startup/edtech-soonicorn-brightchamps-gives-india-business-a-makeover-acquires-90-of-learners-via-schools-11742071.html) — Independent outlet, 16 Nov 2023, directly inspected. Reports management’s India-channel figures and explanation: about 90% of India revenue through B2B after eight months, about 35,000 learners since April, ₹150 per class per child, minimum 15 classes, a 150,000-learner target, and prior India B2C CAC pressure. Distinguishes India from continuing B2C elsewhere. Most company-specific figures are founder or investor statements, not audited figures; “revenue” and “learners” are different denominators.
+[Moneycontrol: BrightCHAMPS shifts India toward schools](https://www.moneycontrol.com/news/business/startup/edtech-soonicorn-brightchamps-gives-india-business-a-makeover-acquires-90-of-learners-via-schools-11742071.html) — Independent outlet, 16 Nov 2023, directly inspected. Reports management’s India-channel figures and explanation: about 90% of India revenue through B2B after eight months, about 35,000 learners since April, ₹150 per class per child, minimum 15 classes, a 150,000-learner target, and prior India B2C CAC pressure. It also reports about four hybrid centers in Vietnam, without naming cities, and a 25–30-center ambition. Distinguishes India from continuing B2C elsewhere. Most company-specific figures are founder or investor statements, not audited figures; “revenue” and “learners” are different denominators.
 
 ## PRJ-0007:SRC-0015
 
@@ -68,7 +68,7 @@ Public-source investigation through 11 December 2026. “Direct” means the pag
 
 ## PRJ-0007:SRC-0017
 
-[Business Standard: BrightCHAMPS acquires Edjust](https://www.business-standard.com/companies/start-ups/edtech-firm-brightchamps-acquires-edjust-in-a-cash-and-stock-deal-125012000805_1.html) — Independent outlet, 20 Jan 2025, directly inspected. Reports undisclosed cash-and-stock consideration, calls it the fourth acquisition, and describes plans for an academic vertical and stricter sales/customer-acquisition standards. Acquisition rationale and planned launch are not realized outcomes.
+[Business Standard: BrightCHAMPS acquires Edjust](https://www.business-standard.com/companies/start-ups/edtech-firm-brightchamps-acquires-edjust-in-a-cash-and-stock-deal-125012000805_1.html) — Independent outlet, 20 Jan 2025, directly inspected. Reports undisclosed cash-and-stock consideration, calls it the fourth acquisition, and describes Edjust’s claim of a parent network in the US and UK. It says the founders would refine sales methods and build networks across BrightCHAMPS’ 30 geographies while leading a new academic distribution channel. These are reported claims and plans; network scale, deployment and results were not disclosed.
 
 ## PRJ-0007:SRC-0018
 
@@ -76,7 +76,7 @@ Public-source investigation through 11 December 2026. “Direct” means the pag
 
 ## PRJ-0007:SRC-0019
 
-[Inc42: BrightCHAMPS FY22 advertising and revenue](https://inc42.com/buzz/edtech-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/) — Article dated 12 Apr 2023, directly inspected 11 Dec 2026 through the accessible locator first recorded as SRC-0047. SRC-0047 is a duplicate audit alias for this same article, not another source. Based on India entity filings and company response; reports ₹22.5 crore standalone operating revenue, roughly ₹98.7 crore net loss, ₹42.4 crore marketing expense and reported geography allocations. Company says foreign entities collect substantial revenue and that India filings are not a global picture; foreign accounts were not provided.
+[Inc42: BrightCHAMPS FY22 advertising and revenue](https://inc42.com/buzz/edtech-soonicorn-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/) — Article dated 12 Apr 2023, directly inspected 11 Dec 2026. Based on India entity filings and company response; reports ₹22.5 crore standalone operating revenue, roughly ₹98.7 crore net loss and ₹42.4 crore marketing expense. It allocates ₹46.5 lakh to India, ₹5 crore to Indonesia and ₹12.9 crore to the rest of the world. Those amounts total ₹18.365 crore and do not reconcile to the ₹22.5 crore headline; the article does not bridge the difference. The company says foreign entities collected additional revenue and that India filings are not a global picture; foreign accounts were not provided. SRC-0047 remains a duplicate audit allocation to this same article, not independent evidence.
 
 ## PRJ-0007:SRC-0020
 
@@ -192,7 +192,7 @@ SRC-0041–0052 were added during the user-requested intent-and-plan review afte
 
 ## PRJ-0007:SRC-0047
 
-[Duplicate locator for SRC-0019 — Inc42 FY22 filing report](https://inc42.com/buzz/edtech-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/) — Allocated during the post-delivery review before recognizing the original URL mismatch. Same article and same filing evidence as SRC-0019, not an independent source. Retained as an audit trail; substantive claims should cite SRC-0019. The reader citations have been corrected to this verified locator.
+[Duplicate source allocation for SRC-0019 — Inc42 FY22 filing report](https://inc42.com/buzz/edtech-soonicorn-brightchamps-spent-inr-5-4-to-earn-every-inr-1-from-operations-in-fy22/) — Added during the post-delivery review after the original link was found inaccessible. It is the same article and filing evidence as SRC-0019, not an independent source. Retained as an audit trail; substantive claims should cite SRC-0019. The canonical locator above was verified in the edition 3 revision.
 
 ## PRJ-0007:SRC-0048
 
@@ -216,7 +216,7 @@ SRC-0041–0052 were added during the user-requested intent-and-plan review afte
 
 ## PRJ-0007:SRC-0053
 
-[University of Economics and Finance, Ho Chi Minh City: Schola/BrightCHAMPS part-time hiring notice](https://www.uef.edu.vn/qhdn/cong-viec-part-time/td09-26-cong-ty-tnhh-schola-brightchamps-part-time-38108) — University-hosted Vietnamese-language employer notice dated 22 Sep 2026, directly inspected 11 Dec 2026. Lists four Ho Chi Minh City hubs and recruiting targets for education consultants, online English and finance teachers, and offline finance teachers. Describes phone and in-person parent consultation, needs assessment, trial scheduling, class coordination, 1:1–1:4 online English lessons, 6–10 student offline finance classes, teacher-provided materials, post-class feedback and academic-team coordination. It is evidence of advertised processes, places and vacancies; it does not establish that roles were filled, each hub operated, families enrolled or the 2024 target was met. Translation is contextual, not certified.
+[University of Economics and Finance, Ho Chi Minh City: Schola/BrightCHAMPS part-time hiring notice](https://www.uef.edu.vn/qhdn/cong-viec-part-time/td09-26-cong-ty-tnhh-schola-brightchamps-part-time-38108) — University-hosted Vietnamese-language employer notice dated 22 Sep 2026, directly inspected 11 Dec 2026. Lists four Ho Chi Minh City hubs and recruiting targets for education consultants, online English and finance teachers, and offline finance teachers. Describes phone and in-person parent consultation, needs assessment, trial scheduling, class coordination, 1:1–1:4 online English lessons, 6–10 student offline finance classes at VND150,000–170,000 per teaching hour, teacher-provided materials, post-class feedback and academic-team coordination. It is evidence of advertised processes, places and vacancies; it does not establish that roles were filled, each hub operated, families enrolled or the 2024 target was met. Translation is contextual, not certified.
 
 ## PRJ-0007:SRC-0054
 
@@ -241,3 +241,23 @@ SRC-0041–0052 were added during the user-requested intent-and-plan review afte
 ## PRJ-0007:SRC-0059
 
 [BrightCHAMPS Next-Gen Hub launch release, republished by Media Bulletins](https://mediabulletins.com/education/brightchamps-goes-phygital-launches-next-gen-hubs-to-offer-hybrid-stem-accredited-classes-in-4-crucial-life-skills/) — Company press-release text dated 15 Feb 2023, directly inspected. States that the first HCMC hub “opened its doors this week” and a second was slated for May 2023. This is a company claim distributed through a press-release outlet, not independent confirmation of opening day, sustained operation or enrollment. It appears to differ in timing/status from SRC-0058; the two reports are not independent evidence of a completed opening.
+
+## PRJ-0007:SRC-0060
+
+BITS Pilani's Practice School Division collected student accounts from the first semester of 2020–21. In the My Smart Price placement section, a participant explicitly identifies the BrightCHAMPS Middle East program, contact with over 5,000 prospective leads, work coordinating over 200 daily demos for four weeks, and changes to teacher matching. The participant attributes a 30% improvement in demo completion to the matching work but does not define the metric. These are first-person volume and process claims; the figures describe different activities and cannot serve as the numerator and denominator of a conversion rate. The placement label also does not establish legal ownership. PDF text directly inspected 11 December 2026, printed pp. 398–401, especially p. 400. [BITS Pilani, Practice School II Chronicles](https://web.bits-pilani.ac.in/uploads/PSD/PS_II_Chronicle_I_SEM_2020_2021.pdf#page=400)
+
+## PRJ-0007:SRC-0061
+
+BrightCHAMPS' India-facing affiliate page describes individual tracking links and a partner dashboard. The referral table advertises commissions of 10%, 12% and 15% across its tiers. The page uses both sign-up and sale language. Its examples do not disclose settled payouts, the share of enrollments from affiliates or acquisition cost across the business. Undated company page, directly inspected 11 December 2026. [BrightCHAMPS affiliate program](https://brightchamps.com/en-in/be-an-entrepreneur)
+
+## PRJ-0007:SRC-0062
+
+The company storefront displayed for the US lists Grade 1 Coding Accelerator I at $37 per one-to-one class or $26 per group class, each with a 45-session minimum, taxes extra and a free trial invitation. These are displayed rates. Transaction prices, sales by format and market share are unknown. Directly inspected 11 December 2026. This has the same company provenance as the US catalog in SRC-0005. [BrightCHAMPS US storefront](https://brightchamps.com/?cf_country=US)
+
+## PRJ-0007:SRC-0063
+
+Create & Learn's US Scratch Junior page advertises live online instruction for groups of two to three children in grades K–2. The introductory lesson is a 45-minute animation activity. A promotional price of $15 was displayed at its enrollment button. This supplies a dated example of another buying option for a US first grader. The two providers offer different curricula and have different commitments after trial. Actual family choices and relative performance are unknown. Undated provider page, directly inspected 11 December 2026. [Create & Learn Scratch Junior](https://www.create-learn.us/coding-for-kids/scratch-junior)
+
+## PRJ-0007:SRC-0064
+
+BrightCHAMPS' India Vedic Maths page listed ₹3,999 before tax, 15 interactive lessons in English, 15–20 minutes per session, lifetime access and an age range of 8–14. The page also invited families to book a free trial. These details specify an offer. They leave the purchase workflow after that invitation, actual counseling, sales, use and progression into live courses open. Undated company page, directly inspected 11 December 2026. [BrightCHAMPS Vedic Maths](https://brightchamps.com/en-in/courses/diy-classes-for-kids/vedic-maths)
