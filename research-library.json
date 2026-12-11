@@ -48,5 +48,86 @@
         "part-01-the-case/08-evidence-notes"
       ]}
     ]
+  },
+  {
+    "project": "PRJ-0004-unacademy-gtm",
+    "sidebarId": "unacademyBook",
+    "label": "Unacademy",
+    "title": "Unacademy: the rise, reset and buyout",
+    "description": "How free lessons became a test-preparation platform, why growth reversed, and how a founder can test an edtech GTM strategy.",
+    "chapters": [
+      {"label": "The Unacademy journey", "chapters": [
+        "part-01-the-case/01-commercial-system",
+        "part-01-the-case/02-origins",
+        "part-01-the-case/03-growth-and-peak",
+        "part-01-the-case/04-reversal",
+        "part-01-the-case/05-bets-and-reset",
+        "part-01-the-case/06-buyout",
+        "part-01-the-case/07-lessons-and-evidence"
+      ]},
+      {"label": "A founder's GTM example", "chapters": [
+        "part-01-the-case/08-buyer-and-offer",
+        "part-01-the-case/09-acquisition-and-sales",
+        "part-01-the-case/10-delivery-and-decisions"
+      ]}
+    ]
+  },
+  {
+    "project": "PRJ-0005-physics-wallah-gtm",
+    "sidebarId": "physicsWallahBook",
+    "label": "Physics Wallah",
+    "title": "Physics Wallah: how a teaching audience became an edtech GTM",
+    "description": "How free exam teaching became paid batches and a multi-format education business, with evidence and founder decisions for a new edtech entrant.",
+    "chapters": [
+      {"label": "The Physics Wallah journey", "chapters": [
+        "part-01-the-case/01-commercial-system",
+        "part-01-the-case/02-origins-and-audience",
+        "part-01-the-case/03-first-offer-and-pricing",
+        "part-01-the-case/04-teachers-and-delivery",
+        "part-01-the-case/05-offline-expansion",
+        "part-01-the-case/06-growth-and-reversals",
+        "part-01-the-case/07-unit-economics-and-evidence",
+        "part-01-the-case/08-founder-gtm-blueprint"
+      ]}
+    ]
+  },
+  {
+    "project": "PRJ-0006-byjus-gtm",
+    "sidebarId": "byjusBook",
+    "label": "BYJU’S",
+    "title": "BYJU’S: from classroom phenomenon to insolvency",
+    "description": "How BYJU’S grew and declined, plus a practical edtech GTM playbook for choosing buyers, acquiring customers, delivering learning and managing cash.",
+    "chapters": [
+      {
+        "label": "The BYJU’S journey",
+        "chapters": [
+          "part-01-the-case/01-commercial-system",
+          "part-01-the-case/02-origins",
+          "part-01-the-case/03-growth-and-peak",
+          "part-01-the-case/04-cracks",
+          "part-01-the-case/05-recovery-and-insolvency",
+          "part-01-the-case/06-outcomes-and-lessons"
+        ]
+      },
+      {
+        "label": "A founder’s GTM example",
+        "chapters": [
+          "part-01-the-case/07-buyer-and-offer",
+          "part-01-the-case/08-funnel-and-delivery",
+          "part-01-the-case/09-cohort-and-decisions"
+        ]
+      },
+      {
+        "label": "A founder’s GTM playbook",
+        "chapters": [
+          "part-02-founder-playbook/10-market-and-customer-discovery",
+          "part-02-founder-playbook/11-acquisition-and-sales",
+          "part-02-founder-playbook/12-delivery-and-learning",
+          "part-02-founder-playbook/13-economics-and-cash",
+          "part-02-founder-playbook/14-repeat-and-operating-plan",
+          "part-02-founder-playbook/15-institutional-sales"
+        ]
+      }
+    ]
   }
 ]

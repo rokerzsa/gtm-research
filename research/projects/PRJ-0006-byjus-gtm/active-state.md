@@ -1,0 +1,11 @@
+# Active state — PRJ-0006
+
+**Edition 3 founder playbook is available for user review; a subsequent execution review identifies unresolved issues. User acceptance remains pending.** The user requested the latest review under DEC-0006; the [11-finding execution-readiness review](edition-3-execution-review-2026-12-10.md) is the current deliverable. It was performed by the same investigator, not an independent user tester. The reader book was not rewritten in this diagnostic review.
+
+The review identifies a dominated-choice flaw in the three-card price question; ambiguity between adult buyers, orders and learner seats; conditional first-cohort cash exposure; no derived acquisition-spend boundary; incomplete role/hour allocation; actual course, customer terms and first-channel execution decisions; an incomplete paired-learning illustration; repeatability planning; and conditional B2B pipeline costs. It separates manuscript repairs from fieldwork that only the real startup can perform, and preserves the prior 19-gap and historical reviews.
+
+Evidence records: 65 source IDs including cross-case research and the directly inspected historical J-PAL tutoring-price evaluation SRC-0065; 14 claims, eight qualified same-investigator challenge targets and three original open historical evidence gaps. The Delhi evaluation is not a direct benchmark for the fictional Bengaluru online course. The startup's customer choices, partners, pricing, cost and learning outcomes remain unobserved; BYJU’S customer-level CAC, causal learning, complete cash bridge and acquisition returns remain unknown.
+
+Focused review validation passed for 11 findings, local links, source registration and the conditional cash, strict acquisition boundary, interview/assessment and school-pipeline arithmetic. No reader page or library configuration changed during this review, so the prior edition 3 build, typecheck, tests, verifier and browser-tree checks remain historical validation of the reader, not a fresh site pass. No paid access, external outreach or deployment occurred.
+
+Reviews, dossier, journal, resource record, gaps and project/workspace indexes were reconciled before this final checkpoint. Next: present the prioritized findings to the user; no authorization for another book revision is implied.
